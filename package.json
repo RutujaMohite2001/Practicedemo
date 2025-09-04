@@ -1,0 +1,23 @@
+{
+  "name": "practicedemo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RutujaMohite2001/Practicedemo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RutujaMohite2001/Practicedemo/issues"
+  },
+  "homepage": "https://github.com/RutujaMohite2001/Practicedemo#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.0"
+  }
+}
